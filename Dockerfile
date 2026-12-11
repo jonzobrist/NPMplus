@@ -6,7 +6,7 @@ ARG LUAJIT_INC=/usr/include/luajit-2.1
 ARG LUAJIT_LIB=/usr/lib
 
 ARG NGINX_VER=release-1.29.4
-ARG DTR_VER=1.29.2
+ARG DTR_VER=1.31.11
 ARG RCP_VER=1.29.4
 
 ARG NB_VER=master
